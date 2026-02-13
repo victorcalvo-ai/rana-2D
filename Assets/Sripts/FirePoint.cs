@@ -27,7 +27,7 @@ public class PlayerShoot : MonoBehaviour
         Rigidbody2D rb = bullet.GetComponent<Rigidbody2D>();
 
         // Dirección según hacia dónde mira el personaje
-        float direccion = transform.parent.localScale.x > 0 ? 1f : -1f;
+        float direccion = transform.localScale.x > 0 ? 1f : -1f;
 
         rb.velocity = new Vector2(direccion * bulletSpeed, 0f);
     }
